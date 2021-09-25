@@ -1,3 +1,5 @@
+Styles we can custom in `hugo-tania`
+
 ## Custom font-family
 
 We have 5 variables to custom font-family in [_variables.scss](https://github.com/WingLim/hugo-tania/blob/main/assets/sass/base/_variables.scss):
