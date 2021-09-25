@@ -37,7 +37,7 @@ params:
   # Enable line numbers, it need to set the same value with
   # markup.hightlight.lineNos
   # Default to false
-  enableLineNos: true
+  enableLineNos: false
 
   # Limit how many categories filter show above search input.
   # Default to 5
