@@ -80,7 +80,9 @@ comments:
     provider: cusdis
 
     cusdis:
-        id: 
+        id:
+        # use for self-host curdis server, default as https://curdis.com
+        host:  
 ```
 
 ### Disqus
