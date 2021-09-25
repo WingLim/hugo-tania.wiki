@@ -17,3 +17,17 @@ Your math formula
 $$
 
 ```
+
+## Disable comments for specify article
+
+Add `commnets: false` to the article which you want to close its comments.
+
+```markdown
+---
+title: Title
+comments: false
+---
+
+Your content
+
+```
