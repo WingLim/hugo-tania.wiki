@@ -1,4 +1,95 @@
 Configurations for `hugo-tania`
 
-- [Menu]()
-- [Site Configuration]()
+Edit your site config following [exampleSite/config.yaml](https://github.com/WingLim/hugo-tania/blob/main/exampleSite/config.example.yaml).
+
+You can also see the toml example in [exampleSite/config.example.toml](https://github.com/WingLim/hugo-tania/blob/main/exampleSite/config.example.toml).
+
+## Menu
+
+Add header/footer menu items.
+
+```yaml
+menu:
+  header:
+    - name: Articles
+      url: "/articles/"
+  footer:
+    - name: RSS
+      url: "/index.xml"
+```
+
+## Site Configuration
+
+There are a few configuration options that you can add to your `config.yaml` file.
+
+```yaml
+params:
+  # Emoji will show before the blog title on site navbar.
+  titleEmoji: '😎'
+
+  # Logo will show before the blog title on site navbar.
+  titleLogo:
+  
+  # Enable float footnotes.
+  # Default to true
+  enableFootnotes: true
+
+  # Limit how many categories filter show above search input.
+  # Default to 5
+  maxCategoryToShow: 10
+
+  # Show your socail information with icon on index bio with `_index.md` content.
+  socialOptions:
+    dev-to:
+    email:
+    facebook:
+    github:
+    instagram:
+    linkedin:
+    medium:
+    stack-overflow:
+    steam:
+    telegram:
+    twitter:
+    twitch:
+    whatsapp:
+
+  # Addtional option for meta SEO
+  siteName:
+  siteDesc: 
+  author: 
+
+  # Comments settings
+  comments:
+    enable: true
+    provider: disqus
+```
+
+## Comments
+
+If you want to enable comments, all provider need add to `config.yaml`:
+
+```yaml
+comments:
+    enable: true
+```
+
+### Disqus
+```yaml
+disqusShortname: 
+comments:
+    enable: true
+    provider: disqus
+```
+
+### Utterances
+```yaml
+comments:
+    enable: true
+    provider: utterances
+    
+    utterances:
+        repo:
+        issueTerm:
+        label: 
+```
