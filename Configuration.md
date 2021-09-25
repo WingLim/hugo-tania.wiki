@@ -34,6 +34,11 @@ params:
   # Default to true
   enableFootnotes: true
 
+  # Enable line numbers, it need to set the same value with
+  # markup.hightlight.lineNos
+  # Default to false
+  enableLineNos: true
+
   # Limit how many categories filter show above search input.
   # Default to 5
   maxCategoryToShow: 10
