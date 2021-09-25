@@ -22,6 +22,9 @@ menu:
 
 There are a few configuration options that you can add to your `config.yaml` file.
 
+Notice: If you enable `lineNos` in `markup.hightlight.lineNos`, you need to set `enableLineNos` to `true`,
+to make sure `copy button` work correctly.
+
 ```yaml
 params:
   # Emoji will show before the blog title on site navbar.
