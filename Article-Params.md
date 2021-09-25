@@ -1,4 +1,4 @@
-Enable features in article
+Enable features in article.
 
 ## Enable math formula render
 
