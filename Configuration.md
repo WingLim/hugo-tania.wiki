@@ -67,12 +67,10 @@ params:
 
 ## Comments
 
-If you want to enable comments, all provider need add to `config.yaml`:
+`hugo-tania` now support these comments system:
 
-```yaml
-comments:
-    enable: true
-```
+- Disqus
+- Utterances
 
 ### Disqus
 ```yaml
