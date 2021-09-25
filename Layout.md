@@ -1,4 +1,4 @@
-Some layouts in `hugo-tania`
+Page layouts in `hugo-tania`
 
 ## Archives
 
