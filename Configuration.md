@@ -69,8 +69,19 @@ params:
 
 `hugo-tania` now support these comments system:
 
+- Cusdis
 - Disqus
 - Utterances
+
+### Cusdis
+```yaml
+comments:
+    enable: true
+    provider: cusdis
+
+    cusdis:
+        id: 
+```
 
 ### Disqus
 ```yaml
