@@ -1,1 +1,1 @@
-Here are documents for theme `hugo-tania`
+Here are documents for theme `hugo-tania`.
