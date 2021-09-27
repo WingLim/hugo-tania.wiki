@@ -18,7 +18,7 @@ $$
 
 ```
 
-## Disable comments for specify article
+## Disable comments on specified article
 
 Add `commnets: false` to the article which you want to close its comments.
 
