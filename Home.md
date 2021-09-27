@@ -2,9 +2,9 @@ Here are documents for theme `hugo-tania`.
 
 ## Quick start
 
-1. Add `hugo-tania` them as submodule.
+`cd` into your site's root dir.
 
-In your site's root dir
+1. Add `hugo-tania` them as submodule.
 
 ```bash
 git submodule add https://github.com/WingLim/hugo-tania themes/hugo-tania
