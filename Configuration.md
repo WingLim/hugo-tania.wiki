@@ -80,6 +80,7 @@ params:
 - Cusdis
 - Disqus
 - Utterances
+- Giscus
 
 ### Cusdis
 ```yaml
@@ -111,4 +112,26 @@ comments:
         repo:
         issueTerm:
         label: 
+```
+
+### Giscus
+```yaml
+comments:
+    enable: true
+    provider: giscus
+    
+    giscus:
+        repo:
+        id:
+        category:
+            name:
+            id:
+        # default to pathname, do not support specific term or number now
+        # options: url, title, og:title
+        mapping:
+        # 1 means true, 0 means false
+        # default to 1
+        reactionsEnabled:
+        # default to 0
+        emitMetadata:
 ```
