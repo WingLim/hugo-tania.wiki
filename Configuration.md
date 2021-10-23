@@ -69,7 +69,7 @@ params:
 
   # Comments settings
   comments:
-    enable: true
+    enabled: true
     provider: disqus
 ```
 
@@ -85,7 +85,7 @@ params:
 ### Cusdis
 ```yaml
 comments:
-    enable: true
+    enabled: true
     provider: cusdis
 
     cusdis:
@@ -98,14 +98,14 @@ comments:
 ```yaml
 disqusShortname: 
 comments:
-    enable: true
+    enabled: true
     provider: disqus
 ```
 
 ### Utterances
 ```yaml
 comments:
-    enable: true
+    enabled: true
     provider: utterances
     
     utterances:
@@ -117,7 +117,7 @@ comments:
 ### Giscus
 ```yaml
 comments:
-    enable: true
+    enabled: true
     provider: giscus
     
     giscus:
